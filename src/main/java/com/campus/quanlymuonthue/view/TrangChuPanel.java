@@ -42,7 +42,7 @@ public class TrangChuPanel extends javax.swing.JPanel {
         btnDMDungCuHocTap = new javax.swing.JButton();
         jLabel10 = new javax.swing.JLabel();
         jLabel3 = new javax.swing.JLabel();
-        jButton1 = new javax.swing.JButton();
+        btnDangDoDung = new javax.swing.JButton();
 
         jPanel3.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         jPanel3.setFocusable(false);
@@ -213,17 +213,17 @@ public class TrangChuPanel extends javax.swing.JPanel {
         add(jLabel3);
         jLabel3.setBounds(30, 490, 480, 20);
 
-        jButton1.setBackground(new java.awt.Color(0, 102, 0));
-        jButton1.setFont(new java.awt.Font("SansSerif", 1, 12)); // NOI18N
-        jButton1.setForeground(new java.awt.Color(255, 255, 255));
-        jButton1.setText("Đăng đồ dùng →");
-        jButton1.addActionListener(new java.awt.event.ActionListener() {
+        btnDangDoDung.setBackground(new java.awt.Color(0, 102, 0));
+        btnDangDoDung.setFont(new java.awt.Font("SansSerif", 1, 12)); // NOI18N
+        btnDangDoDung.setForeground(new java.awt.Color(255, 255, 255));
+        btnDangDoDung.setText("Đăng đồ dùng →");
+        btnDangDoDung.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton1ActionPerformed(evt);
+                btnDangDoDungActionPerformed(evt);
             }
         });
-        add(jButton1);
-        jButton1.setBounds(730, 480, 130, 23);
+        add(btnDangDoDung);
+        btnDangDoDung.setBounds(750, 480, 130, 23);
     }// </editor-fold>//GEN-END:initComponents
 
     private void txtTimKiemActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtTimKiemActionPerformed
@@ -254,9 +254,9 @@ public class TrangChuPanel extends javax.swing.JPanel {
         // TODO add your handling code here:
     }//GEN-LAST:event_btnDMDungCuHocTapActionPerformed
 
-    private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
+    private void btnDangDoDungActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnDangDoDungActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_jButton1ActionPerformed
+    }//GEN-LAST:event_btnDangDoDungActionPerformed
 
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
@@ -264,10 +264,10 @@ public class TrangChuPanel extends javax.swing.JPanel {
     private javax.swing.JButton btnDMDungCuHocTap;
     private javax.swing.JButton btnDMSachvaTaiLieuHocTap;
     private javax.swing.JButton btnDMThietBiDienTu;
+    private javax.swing.JButton btnDangDoDung;
     private javax.swing.JButton btnDanhMuc;
     private javax.swing.JButton btnDoDungSinhHoat;
     private javax.swing.ButtonGroup buttonGroup1;
-    private javax.swing.JButton jButton1;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel10;
     private javax.swing.JLabel jLabel2;
